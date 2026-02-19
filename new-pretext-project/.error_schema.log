@@ -1,0 +1,4 @@
+/Users/libardo/Documents/GitHub/Nuevon/new-pretext-project/source/main.ptx:35:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMNAME: Expecting element biography, got colophon
+/Users/libardo/Documents/GitHub/Nuevon/new-pretext-project/source/main.ptx:3:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMNAME: Expecting element docinfo, got pretext
+/Users/libardo/Documents/GitHub/Nuevon/new-pretext-project/source/main.ptx:3:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMWRONG: Did not expect element pretext there
+/Users/libardo/Documents/GitHub/Nuevon/new-pretext-project/source/main.ptx:3:0:ERROR:RELAXNGV:RELAXNG_ERR_ELEMNAME: Expecting element webwork, got pretext
